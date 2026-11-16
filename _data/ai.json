@@ -14,7 +14,7 @@
       "models": "OpenAI Codex · GPT-6",
       "summary": {
         "en": "Constructs a bounded pseudoconvex family of hyperconvex domains in complex dimension two that disproves both parts of Hosono's conjecture on variation of Azukawa pseudometrics and indicatrix volumes.",
-        "zh": "构造复二维中的一组有界超凸区域，总空间有界伪凸，同时否定 Hosono 关于 Azukawa 度量和指标体体积变动猜想的两个部分。",
+        "zh": "构造复二维中的一组有界超凸区域，总空间有界拟凸，同时否定 Hosono 关于 Azukawa 度量和指标体体积变动猜想的两个部分。",
         "ja": "複素2次元において、有界超凸領域からなる有界擬凸な族を構成し、Azukawa 擬計量と指標体の体積の変動に関する Hosono 予想の両方の主張を否定します。"
       },
       "ai_usage": {
@@ -176,7 +176,7 @@
       "models": "DeepSeek V4 · OpenAI Codex",
       "summary": {
         "en": "Increasing the derivative order on the unit disk yields counterexamples to ξ-reduction and minimal-integral duality for every 0 < p < 1. The paper also proves minimal-integral duality on arbitrary pseudoconvex domains for p ≥ 1.",
-        "zh": "通过提高单位圆盘上核的阶数，为每个 0 < p < 1 构造 ξ-reduction 与极小积分对偶的反例；同时证明 p ≥ 1 时任意伪凸域上的极小积分对偶成立。",
+        "zh": "通过提高单位圆盘上核的阶数，为每个 0 < p < 1 构造 ξ-reduction 与极小积分对偶的反例；同时证明 p ≥ 1 时任意拟凸域上的极小积分对偶成立。",
         "ja": "単位円板上で微分の次数を上げることで、すべての 0 < p < 1 に対して ξ-reduction と極小積分双対性の反例を構成します。また、p ≥ 1 では任意の擬凸領域上で極小積分双対性が成立することを証明します。"
       },
       "ai_usage": {
@@ -196,7 +196,7 @@
       "models": "GPT-5.6 Sol · GPT-6",
       "summary": {
         "en": "Gives counterexamples to fiberwise log-plurisubharmonicity for every p > 2, with an explicit kernel formula and strictly negative Levi form along a holomorphic section. Exhaustion also yields bounded pseudoconvex counterexamples, establishing the sharp threshold p = 2.",
-        "zh": "对每个 p > 2 构造纤维方向对数多次调和性的反例，给出显式核公式及全纯截面上的严格负 Levi 形式；通过穷竭得到有界伪凸反例，确定精确阈值 p = 2。",
+        "zh": "对每个 p > 2 构造纤维方向对数多次调和性的反例，给出显式核公式及全纯截面上的严格负 Levi 形式；通过穷竭得到有界拟凸反例，确定精确阈值 p = 2。",
         "ja": "すべての p > 2 に対し、ファイバー方向の対数多重劣調和性の反例を構成し、核の明示公式と正則切断上の負の Levi 形式を与えます。増大列による近似から有界擬凸反例も得られ、p = 2 が正確な閾値であることを示します。"
       },
       "ai_usage": {
