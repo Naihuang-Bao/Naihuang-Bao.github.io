@@ -48,7 +48,12 @@
               <summary>{{ labels.ai }} <span class="ai-models" lang="en">{{ paper.models | escape }}</span></summary>
               <p>{{ paper.ai_usage[ai_lang] | escape }}</p>
             </details>
-            <a class="ai-pdf" href="{{ site.baseurl }}{{ paper.pdf }}" target="_blank" rel="noopener" aria-label="{{ labels.pdf }}: {{ paper.title | escape }} ({{ labels.new_tab }})">{{ labels.pdf }} <span aria-hidden="true">↗</span></a>
+            <div class="ai-paper-links">
+              {% if paper.lean %}
+              <a class="ai-pdf ai-lean" href="{{ site.baseurl }}{{ paper.lean }}" download aria-label="{{ labels.lean }} · {{ paper.title | escape }}">{{ labels.lean }} <span aria-hidden="true">↓</span></a>
+              {% endif %}
+              <a class="ai-pdf" href="{{ site.baseurl }}{{ paper.pdf }}" target="_blank" rel="noopener" aria-label="{{ labels.pdf }}: {{ paper.title | escape }} ({{ labels.new_tab }})">{{ labels.pdf }} <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
         {% endfor %}

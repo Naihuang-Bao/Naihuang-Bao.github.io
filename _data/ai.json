@@ -47,6 +47,28 @@
       "review_status": "self_reviewed"
     },
     {
+      "id": "jonsson-mustata-conjecture",
+      "featured": true,
+      "group": "valuations",
+      "title": "The Jonsson–Mustaţă conjecture on valuations computing asymptotic jumping numbers",
+      "pdf": "/assets/papers/jonsson-mustata-conjecture.pdf?v=4bc0dcf0",
+      "lean": "/assets/code/jonsson-mustata-conjecture-lean4.zip?v=84d0c815",
+      "pages": 10,
+      "models": "GPT 6.2 Astra Max",
+      "summary": {
+        "en": "We prove the Jonsson–Mustaţă conjecture in full by showing that in every dimension and for any nonzero auxiliary ideal, every real valuation computing a finite positive asymptotic jumping number is quasi-monomial.",
+        "zh": "本文完整证明了 Jonsson–Mustaţă（JM）猜想，即在任意维数下，对任意非零辅助理想，计算有限正渐近跳跃数的每个实赋值都是拟单项赋值。",
+        "ja": "任意の次元で、任意の非零補助イデアルに対する有限かつ正の漸近跳躍数を計算する実付値がすべて準単項付値であることを示し、Jonsson–Mustaţă 予想を完全に証明します。"
+      },
+      "ai_usage": {
+        "en": "The authors used OpenAI Codex (GPT 6.2 Astra Max) extensively to develop and check the mathematical arguments, write the manuscript, and prepare the accompanying Lean 4 formalization. The formalization takes resolution of singularities with local coordinate data and Kawamata–Viehweg vanishing as inputs.",
+        "zh": "作者在推导和检查数学论证、撰写论文及编写配套 Lean 4 代码时广泛使用了 OpenAI Codex（GPT 6.2 Astra Max）。形式化证明以带局部坐标数据的奇点消解和 Kawamata–Viehweg 消灭定理为外部输入。",
+        "ja": "数学的議論の展開と確認、論文の執筆、付属の Lean 4 コードの作成に、OpenAI Codex（GPT 6.2 Astra Max）を広く使用しました。形式化では、局所座標のデータを伴う特異点解消と Kawamata–Viehweg 消滅定理を外部の仮定として用いています。"
+      },
+      "updated": "2026-12-07",
+      "review_status": "pending"
+    },
+    {
       "id": "equisingular-analytic-approximation",
       "group": "valuations",
       "title": "Critical divisorial detectors and equisingular analytic approximation",
@@ -258,6 +280,7 @@
       "language": "PDF in English",
       "updated": "Updated",
       "pdf": "Read PDF",
+      "lean": "Lean 4 source (ZIP)",
       "new_tab": "opens in a new tab",
       "ai": "AI contribution",
       "date_note": "Update dates are shown where recorded.",
@@ -277,6 +300,7 @@
       "language": "PDF 为英文",
       "updated": "更新",
       "pdf": "阅读 PDF",
+      "lean": "Lean 4 源码（ZIP）",
       "new_tab": "在新标签页打开",
       "ai": "AI 参与说明",
       "date_note": "更新日期仅在已有记录时显示。",
@@ -296,6 +320,7 @@
       "language": "PDF は英語",
       "updated": "更新",
       "pdf": "PDF を読む",
+      "lean": "Lean 4 ソース（ZIP）",
       "new_tab": "新しいタブで開く",
       "ai": "AI の関与",
       "date_note": "更新日は記録がある場合のみ表示しています。",
