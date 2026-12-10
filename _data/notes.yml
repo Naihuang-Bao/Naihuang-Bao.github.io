@@ -1,3 +1,13 @@
+- id: jonsson-mustata-conjecture
+  title:
+    en: Jonsson-Mustata 猜想的证明
+    zh: Jonsson-Mustata 猜想的证明
+    ja: Jonsson-Mustata 猜想的证明
+  file_language: zh
+  links:
+    - path: /zh/notes/jonsson-mustata-conjecture/
+      label: web
+
 - id: number-theory-1
   title:
     en: Number Theory I

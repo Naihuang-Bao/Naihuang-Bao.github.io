@@ -32,7 +32,7 @@
           <h3 id="{{ paper.id }}-title" lang="en">{{ paper.title | escape }}</h3>
           <ul class="ai-meta" aria-label="{{ paper.title | escape }}">
             {% if paper.review_status == 'self_reviewed' %}
-            <li class="ai-review-status" title="{{ labels.review_note | escape }}">{{ labels.self_reviewed }}</li>
+            <li class="ai-review-status" title="{{ paper.review_statement[ai_lang] | default: labels.review_note | escape }}">{{ labels.self_reviewed }}</li>
             {% elsif paper.review_status == 'in_progress' %}
             <li class="ai-review-status ai-review-pending">{{ labels.review_in_progress }}</li>
             {% else %}
@@ -46,7 +46,7 @@
           <div class="ai-paper-footer">
             <details class="ai-disclosure">
               <summary>{{ labels.ai }} <span class="ai-models" lang="en">{{ paper.models | escape }}</span></summary>
-              <p>{{ paper.ai_usage[ai_lang] | escape }}</p>
+              <p>{{ paper.ai_usage[ai_lang] | escape }}{% if paper.review_statement %} {{ paper.review_statement[ai_lang] | escape }}{% endif %}</p>
             </details>
             <div class="ai-paper-links">
               {% if paper.lean %}

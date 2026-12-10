@@ -35,6 +35,7 @@ en:
     ja: 日本語
   note_links:
     pdf: View PDF
+    web: Read online
     questions: Questions
     answers: Solutions
 
@@ -75,6 +76,7 @@ zh:
     ja: 日本語
   note_links:
     pdf: 查看 PDF
+    web: 在线阅读
     questions: 试题
     answers: 解答
 
@@ -115,5 +117,6 @@ ja:
     ja: 日本語
   note_links:
     pdf: PDF を見る
+    web: ウェブで読む
     questions: 問題
     answers: 解答

@@ -119,6 +119,42 @@ p, ul { margin-top: 0; }
 .language-note { font-size: 13px; color: var(--muted); }
 .note-links { display: inline; }
 
+/* Long-form mathematical notes. */
+.math-note .note-layout { display: grid; grid-template-columns: minmax(0, 1fr) 230px; grid-template-areas: "body toc"; gap: 55px; align-items: start; }
+.math-note .note-contents { grid-area: toc; position: sticky; top: 30px; padding-left: 20px; border-left: 1px solid var(--line); font-size: 14px; }
+.math-note .note-contents p { margin: 0; }
+.math-note .note-contents ol { margin: 8px 0; padding-left: 1.6em; }
+.math-note .note-contents li { margin: 5px 0; }
+.math-note .note-contents li::marker { color: var(--muted); }
+.math-note .note-contents a { text-decoration: none; }
+.math-note .note-contents a:hover { text-decoration: underline; }
+.math-note .note-body { grid-area: body; min-width: 0; line-height: 1.95; overflow-wrap: anywhere; }
+.math-note .note-body [id] { scroll-margin-top: 20px; }
+.math-note .note-body h2 { margin: 42px 0 20px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 22px; }
+.math-note .note-body hr { margin: 28px 0; border: none; border-top: 1px solid var(--line); }
+.math-note .note-body blockquote { margin: 20px 0; padding: 16px 20px; border-left: 3px solid var(--accent); background: var(--accent-light); }
+.math-note .note-body blockquote p:last-child { margin-bottom: 0; }
+.math-note .note-body blockquote strong:first-child { color: var(--accent-text); }
+.math-note .note-body div[id^="eq-"] { overflow-x: auto; }
+.math-note .note-body :target { outline: 1px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 920px) {
+  .math-note .note-layout { display: block; }
+  .math-note .note-contents { position: static; margin-bottom: 28px; }
+  .math-note .note-contents ol { columns: 2; }
+  .math-note .note-contents li { margin: 0 0 4px; break-inside: avoid; }
+}
+@media (max-width: 540px) {
+  .math-note .page-heading h1 { font-size: clamp(20px, 6vw, 26px); text-wrap: balance; }
+  .math-note .note-body .long-formula { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle; }
+  .math-note .note-contents ol { columns: 1; }
+  .math-note .note-body h2 { font-size: 19px; }
+  .math-note .note-body blockquote { padding: 12px 14px; }
+}
+@media print {
+  .math-note .note-layout { display: block; }
+  .math-note .note-contents { display: none; }
+}
+
 /* Resume sections follow the same flat document structure. */
 .resume-layout { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 55px; align-items: start; }
 .math-resume { min-width: 0; }
