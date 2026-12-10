@@ -51,9 +51,9 @@
       "featured": true,
       "group": "valuations",
       "title": "The Jonsson–Mustaţă conjecture on valuations computing asymptotic jumping numbers",
-      "pdf": "/assets/papers/jonsson-mustata-conjecture.pdf?v=12de52d5",
-      "lean": "/assets/code/jonsson-mustata-conjecture-lean4.zip?v=db6348ab",
-      "pages": 11,
+      "pdf": "/assets/papers/jonsson-mustata-conjecture.pdf?v=872f94f8",
+      "lean": "/assets/code/jonsson-mustata-conjecture-lean4.zip?v=6094027d",
+      "pages": 10,
       "models": "GPT 6.2 Astra Max",
       "summary": {
         "en": "We prove the Jonsson–Mustaţă conjecture in full by showing that in every dimension and for any nonzero auxiliary ideal, every real valuation computing a finite positive asymptotic jumping number is quasi-monomial.",
