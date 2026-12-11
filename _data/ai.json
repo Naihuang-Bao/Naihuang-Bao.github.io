@@ -51,7 +51,7 @@
       "featured": true,
       "group": "valuations",
       "title": "The Jonsson–Mustaţă conjecture on valuations computing asymptotic jumping numbers",
-      "pdf": "/assets/papers/jonsson-mustata-conjecture.pdf?v=872f94f8",
+      "pdf": "/assets/papers/jonsson-mustata-conjecture.pdf?v=0cd0740d",
       "lean": "/assets/code/jonsson-mustata-conjecture-lean4.zip?v=6094027d",
       "pages": 10,
       "models": "GPT 6.2 Astra Max",
@@ -65,7 +65,7 @@
         "zh": "作者在推导和检查数学论证、撰写论文及编写配套 Lean 4 代码时广泛使用了 OpenAI Codex（GPT 6.2 Astra Max）。形式化证明以带局部坐标数据的奇点消解和 Kawamata–Viehweg 消灭定理为外部输入。",
         "ja": "数学的議論の展開と確認、論文の執筆、付属の Lean 4 コードの作成に、OpenAI Codex（GPT 6.2 Astra Max）を広く使用しました。形式化では、局所座標のデータを伴う特異点解消と Kawamata–Viehweg 消滅定理を外部の仮定として用いています。"
       },
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "review_status": "self_reviewed",
       "review_statement": {
         "en": "The authors have reviewed the mathematical arguments and take full responsibility for the content of this article.",
