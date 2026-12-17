@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<div class="note-layout">
+  {{ content }}
+</div>
+
+{% assign series = site.data.notes | where: "id", page.series | first %}
+<nav class="note-pagination" aria-label="系列笔记">
+  {% for link in series.links %}
+    {% if link.path == page.url %}
+      {% unless forloop.first %}
+        {% assign previous_index = forloop.index0 | minus: 1 %}
+        {% assign previous = series.links[previous_index] %}
+        <a rel="prev" href="{{ previous.path | relative_url }}">← 上一篇 {{ previous.text }}</a>
+      {% endunless %}
+      <a href="{{ '/zh/notes/' | relative_url }}#{{ series.id }}">{{ series.title.zh }}</a>
+      {% unless forloop.last %}
+        {% assign following = series.links[forloop.index] %}
+        <a rel="next" href="{{ following.path | relative_url }}">下一篇 {{ following.text }} →</a>
+      {% endunless %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+</nav>

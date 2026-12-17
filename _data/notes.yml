@@ -85,31 +85,31 @@
     ja: 超越数論入門
   file_language: zh
   links:
-    - path: /assets/mdnotes/transcendence/transcendence01.pdf
+    - path: /zh/notes/transcendence/01/
       text: "01"
-    - path: /assets/mdnotes/transcendence/transcendence02.pdf
+    - path: /zh/notes/transcendence/02/
       text: "02"
-    - path: /assets/mdnotes/transcendence/transcendence03.pdf
+    - path: /zh/notes/transcendence/03/
       text: "03"
-    - path: /assets/mdnotes/transcendence/transcendence04.pdf
+    - path: /zh/notes/transcendence/04/
       text: "04"
-    - path: /assets/mdnotes/transcendence/transcendence05.pdf
+    - path: /zh/notes/transcendence/05/
       text: "05"
-    - path: /assets/mdnotes/transcendence/transcendence06.pdf
+    - path: /zh/notes/transcendence/06/
       text: "06"
-    - path: /assets/mdnotes/transcendence/transcendence07.pdf
+    - path: /zh/notes/transcendence/07/
       text: "07"
-    - path: /assets/mdnotes/transcendence/transcendence08.pdf
+    - path: /zh/notes/transcendence/08/
       text: "08"
-    - path: /assets/mdnotes/transcendence/transcendence09.pdf
+    - path: /zh/notes/transcendence/09/
       text: "09"
-    - path: /assets/mdnotes/transcendence/transcendence10.pdf
+    - path: /zh/notes/transcendence/10/
       text: "10"
-    - path: /assets/mdnotes/transcendence/transcendence11.pdf
+    - path: /zh/notes/transcendence/11/
       text: "11"
-    - path: /assets/mdnotes/transcendence/transcendence12.pdf
+    - path: /zh/notes/transcendence/12/
       text: "12"
-    - path: /assets/mdnotes/transcendence/transcendence13.pdf
+    - path: /zh/notes/transcendence/13/
       text: "13"
 
 - id: valuative-tree
@@ -119,33 +119,33 @@
     ja: 付値木理論入門
   file_language: zh
   links:
-    - path: /assets/mdnotes/valtree/valtree01.pdf
+    - path: /zh/notes/valtree/01/
       text: "01"
-    - path: /assets/mdnotes/valtree/valtree02.pdf
+    - path: /zh/notes/valtree/02/
       text: "02"
-    - path: /assets/mdnotes/valtree/valtree03.pdf
+    - path: /zh/notes/valtree/03/
       text: "03"
-    - path: /assets/mdnotes/valtree/valtree04.pdf
+    - path: /zh/notes/valtree/04/
       text: "04"
-    - path: /assets/mdnotes/valtree/valtree05.pdf
+    - path: /zh/notes/valtree/05/
       text: "05"
-    - path: /assets/mdnotes/valtree/valtree06.pdf
+    - path: /zh/notes/valtree/06/
       text: "06"
-    - path: /assets/mdnotes/valtree/valtree07.pdf
+    - path: /zh/notes/valtree/07/
       text: "07"
-    - path: /assets/mdnotes/valtree/valtree08.pdf
+    - path: /zh/notes/valtree/08/
       text: "08"
-    - path: /assets/mdnotes/valtree/valtree09.pdf
+    - path: /zh/notes/valtree/09/
       text: "09"
-    - path: /assets/mdnotes/valtree/valtree10.pdf
+    - path: /zh/notes/valtree/10/
       text: "10"
-    - path: /assets/mdnotes/valtree/valtree11.pdf
+    - path: /zh/notes/valtree/11/
       text: "11"
-    - path: /assets/mdnotes/valtree/valtree12.pdf
+    - path: /zh/notes/valtree/12/
       text: "12"
-    - path: /assets/mdnotes/valtree/valtree13.pdf
+    - path: /zh/notes/valtree/13/
       text: "13"
-    - path: /assets/mdnotes/valtree/valtree14.pdf
+    - path: /zh/notes/valtree/14/
       text: "14"
 
 - id: gaokao

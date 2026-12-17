@@ -2,7 +2,7 @@
 {% assign t = site.data.i18n[current_lang] %}
 <section class="publications notes-publications">
   {% for note in site.data.notes %}
-  <article class="publication note-item">
+  <article class="publication note-item" id="{{ note.id }}">
     <p>
       <strong>{{ note.title[current_lang] }}.</strong>
       <span class="language-note">({% if current_lang == "en" %}in {{ t.languages[note.file_language] }}{% else %}{% if current_lang == "zh" %}文件语言：{% else %}ファイル言語：{% endif %}{{ t.languages[note.file_language] }}{% endif %})</span>

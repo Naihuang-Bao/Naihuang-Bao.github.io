@@ -131,6 +131,14 @@ p, ul { margin-top: 0; }
 .math-note .note-body { grid-area: body; min-width: 0; line-height: 1.95; overflow-wrap: anywhere; }
 .math-note .note-body [id] { scroll-margin-top: 20px; }
 .math-note .note-body h2 { margin: 42px 0 20px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 22px; }
+.math-note .note-body h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.math-note .note-body h3 { margin: 28px 0 12px; font-size: 18px; }
+.math-note .note-body img { margin: 24px auto; height: auto; }
+.math-note .note-body li { margin-block: 6px; }
+.math-note .note-body :is(ul, ol) { padding-left: 1.6em; }
+.note-pagination { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14px; }
+.note-pagination a:not([rel]) { grid-column: 2; }
+.note-pagination a[rel="next"] { justify-self: end; }
 .math-note .note-body hr { margin: 28px 0; border: none; border-top: 1px solid var(--line); }
 .math-note .note-body blockquote { margin: 20px 0; padding: 16px 20px; border-left: 3px solid var(--accent); background: var(--accent-light); }
 .math-note .note-body blockquote p:last-child { margin-bottom: 0; }
@@ -152,7 +160,7 @@ p, ul { margin-top: 0; }
 }
 @media print {
   .math-note .note-layout { display: block; }
-  .math-note .note-contents { display: none; }
+  .math-note .note-contents, .note-pagination { display: none; }
 }
 
 /* Resume sections follow the same flat document structure. */

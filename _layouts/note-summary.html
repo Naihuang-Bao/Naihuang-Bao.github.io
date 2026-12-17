@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{% assign series = site.data.notes | where: "id", page.series | first %}
+<section class="publications notes-publications">
+  <p class="publication note-item">
+    {% for link in series.links %}
+    <a href="{{ site.baseurl }}{{ link.path }}" target="_blank" rel="noopener" class="paper-link">{{ link.text }}</a>
+    {% endfor %}
+  </p>
+</section>
