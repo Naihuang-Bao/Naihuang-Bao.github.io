@@ -1,0 +1,16 @@
+---
+layout: default
+title: An Introduction to Transcendental Number Theory (in Chinese)
+permalink: /transcendence-summary/
+lang: en
+section: notes
+---
+
+{% assign series = site.data.notes | where: "id", "transcendence" | first %}
+<section class="publications notes-publications">
+  <p class="publication note-item">
+    {% for link in series.links %}
+    <a href="{{ site.baseurl }}{{ link.path }}" target="_blank" rel="noopener" class="paper-link">{{ link.text }}</a>
+    {% endfor %}
+  </p>
+</section>

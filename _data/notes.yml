@@ -78,6 +78,40 @@
     - path: /assets/seminar/bcam.pdf
       label: pdf
 
+- id: transcendence
+  title:
+    en: An Introduction to Transcendental Number Theory
+    zh: 超越数理论简介
+    ja: 超越数論入門
+  file_language: zh
+  links:
+    - path: /assets/mdnotes/transcendence/transcendence01.pdf
+      text: "01"
+    - path: /assets/mdnotes/transcendence/transcendence02.pdf
+      text: "02"
+    - path: /assets/mdnotes/transcendence/transcendence03.pdf
+      text: "03"
+    - path: /assets/mdnotes/transcendence/transcendence04.pdf
+      text: "04"
+    - path: /assets/mdnotes/transcendence/transcendence05.pdf
+      text: "05"
+    - path: /assets/mdnotes/transcendence/transcendence06.pdf
+      text: "06"
+    - path: /assets/mdnotes/transcendence/transcendence07.pdf
+      text: "07"
+    - path: /assets/mdnotes/transcendence/transcendence08.pdf
+      text: "08"
+    - path: /assets/mdnotes/transcendence/transcendence09.pdf
+      text: "09"
+    - path: /assets/mdnotes/transcendence/transcendence10.pdf
+      text: "10"
+    - path: /assets/mdnotes/transcendence/transcendence11.pdf
+      text: "11"
+    - path: /assets/mdnotes/transcendence/transcendence12.pdf
+      text: "12"
+    - path: /assets/mdnotes/transcendence/transcendence13.pdf
+      text: "13"
+
 - id: valuative-tree
   title:
     en: An Introduction to Valuative Tree Theory
