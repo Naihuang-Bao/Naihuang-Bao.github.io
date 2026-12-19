@@ -98,7 +98,7 @@
       "featured": true,
       "group": "valuations",
       "title": "Equality in the Demailly–Pham inequality and monomial valuations",
-      "pdf": "/assets/papers/analytic-dp-equality.pdf?v=cd187a5e",
+      "pdf": "/assets/papers/analytic-dp-equality.pdf?v=40bdcba8",
       "pages": 18,
       "models": "OpenAI Codex · GPT-6",
       "summary": {
@@ -107,16 +107,16 @@
         "ja": "正の Lelong 数をもつ局所 Cegrell 類の多重劣調和関数の芽について、Demailly–Pham 不等式の等号成立条件を、正則座標に関する Green 化の対角形によって特徴づけます。これを用いて、中心が任意で log discrepancy が有限な実付値に対し、Baily の予想 6.3 を証明します。中心が閉点の場合には、付値を単項化するパラメータとして収束べき級数を選ぶことができます。"
       },
       "ai_usage": {
-        "en": "Shijie Bao posted the first version on this website on September 17, 2026. He chose the problem, proposed the analytic approach and suggested the extension to arbitrary centers. OpenAI Codex (GPT-6) was used to develop the arguments and to draft and revise the manuscript.",
-        "zh": "Shijie Bao 于 2026 年 9 月 17 日在本主页发布了首版。他选定了研究问题，提出了解析方法，并建议将结论推广到任意中心。OpenAI Codex（GPT-6）协助完成数学论证及论文的撰写与修订。",
-        "ja": "Shijie Bao は 2026 年 9 月 17 日に本サイトで初版を公開しました。研究課題の選定に加え、解析的手法の採用と任意の中心への拡張を提案しました。数学的議論の展開と原稿の執筆・改訂には OpenAI Codex（GPT-6）を使用しました。"
+        "en": "The first version of this paper was posted on Shijie Bao’s personal homepage on September 17, 2026. The authors choose the research problem, propose the analytic approach, and suggest the extension to arbitrary centers. They use OpenAI Codex (GPT-6) to develop the arguments and to draft and revise the manuscript.",
+        "zh": "本文首版于 2026 年 9 月 17 日发布在 Shijie Bao 的个人主页上。全体作者共同选定研究问题，提出解析方法，并建议将结论推广到任意中心。作者们使用 OpenAI Codex（GPT-6）协助完成数学论证及论文的撰写与修订。",
+        "ja": "本論文の初版は 2026 年 9 月 17 日に Shijie Bao の個人ホームページで公開されました。著者らは研究課題を選定し、解析的手法と任意の中心への拡張を提案しました。数学的議論の展開と原稿の執筆・改訂には OpenAI Codex（GPT-6）を使用しました。"
       },
       "updated": "2026-12-19",
       "review_status": "self_reviewed",
       "review_statement": {
-        "en": "The authors have verified the mathematical arguments.",
-        "zh": "全体作者已核验本文的数学论证。",
-        "ja": "著者全員が本論文の数学的議論を検証しました。"
+        "en": "The authors have verified the mathematical arguments and take full responsibility for the content of this article.",
+        "zh": "全体作者已核验本文的数学论证，并对论文内容承担全部责任。",
+        "ja": "著者全員が数学的議論を検証し、本論文の内容に全責任を負います。"
       }
     },
     {
