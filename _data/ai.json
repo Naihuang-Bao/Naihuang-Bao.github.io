@@ -98,21 +98,26 @@
       "featured": true,
       "group": "valuations",
       "title": "Equality in the Demailly–Pham inequality and monomial valuations",
-      "pdf": "/assets/papers/analytic-dp-equality.pdf?v=3ea682b3",
-      "pages": 30,
+      "pdf": "/assets/papers/analytic-dp-equality.pdf?v=cd187a5e",
+      "pages": 18,
       "models": "OpenAI Codex · GPT-6",
       "summary": {
-        "en": "Presents a candidate analytic proof of the Demailly–Pham equality classification for plurisubharmonic germs in the local Cegrell class with positive Lelong number, in terms of diagonal logarithmic greenifications. It derives, conditional on that classification, the finite-discrepancy case of Baily's Conjecture 6.3 for arbitrary centers, using multiplier-ideal restriction and discrepancy rigidity to obtain monomial parameters in the original formal ring.",
-        "zh": "给出局部 Cegrell 类中具有正 Lelong 数的一般 psh germ 的 DP 等号分类候选证明，以对角对数型 Green 化刻画等号情形。以该解析分类为前提，通过乘子理想限制定理与 discrepancy 等号刚性，推出 Baily Conjecture 6.3 的任意中心、有限 discrepancy 情形，并在原形式环中得到单项式参数。",
-        "ja": "正の Lelong 数を持つ局所 Cegrell 類の一般の多重劣調和関数の芽について、対角対数型の Green 化による Demailly–Pham 等号分類の証明案を提示します。この解析的分類を前提として、乗数イデアルの制限定理と discrepancy の等号剛性を用い、任意の中心と有限の discrepancy の場合に Baily の予想 6.3 を導き、元の形式的局所環で単項化するパラメータを得ます。"
+        "en": "For plurisubharmonic germs in the local Cegrell class with positive Lelong number, we characterize equality in the Demailly–Pham inequality by a diagonal form of the greenification in holomorphic coordinates. We deduce Baily’s Conjecture 6.3 for real valuations of finite log discrepancy with arbitrary center. When the center is the closed point, the monomial parameters can be chosen convergent.",
+        "zh": "对局部 Cegrell 类中具有正 Lelong 数的多重次调和函数芽，我们用其 Green 化在全纯坐标下的对角形式刻画 Demailly–Pham 不等式的等号情形。由此对任意中心、具有有限对数差异的实赋值证明了 Baily 猜想 6.3。当中心为闭点时，可在全纯坐标下将赋值单项化。",
+        "ja": "正の Lelong 数をもつ局所 Cegrell 類の多重劣調和関数の芽について、Demailly–Pham 不等式の等号成立条件を、正則座標に関する Green 化の対角形によって特徴づけます。これを用いて、中心が任意で log discrepancy が有限な実付値に対し、Baily の予想 6.3 を証明します。中心が閉点の場合には、付値を単項化するパラメータとして収束べき級数を選ぶことができます。"
       },
       "ai_usage": {
-        "en": "The author selected the research problem, proposed the analytic direction, and suggested the extension to arbitrary centers. The arguments and exposition were developed with OpenAI Codex (GPT-6). Mathematical verification by the author remains pending; no independent verification or peer review is claimed.",
-        "zh": "作者选定研究问题、提出解析方向，并建议推广到任意中心。论证与写作由 OpenAI Codex（GPT-6）协助完成，尚待作者进行数学验证；不宣称已完成独立验证或同行评议。",
-        "ja": "著者は研究課題と解析的な方針を選び、任意の中心への拡張を提案しました。論証と記述は OpenAI Codex（GPT-6）の支援で作成されました。著者による数学的検証は未完了であり、独立した検証や査読を経たとは主張していません。"
+        "en": "Shijie Bao posted the first version on this website on September 17, 2026. He chose the problem, proposed the analytic approach and suggested the extension to arbitrary centers. OpenAI Codex (GPT-6) was used to develop the arguments and to draft and revise the manuscript.",
+        "zh": "Shijie Bao 于 2026 年 9 月 17 日在本主页发布了首版。他选定了研究问题，提出了解析方法，并建议将结论推广到任意中心。OpenAI Codex（GPT-6）协助完成数学论证及论文的撰写与修订。",
+        "ja": "Shijie Bao は 2026 年 9 月 17 日に本サイトで初版を公開しました。研究課題の選定に加え、解析的手法の採用と任意の中心への拡張を提案しました。数学的議論の展開と原稿の執筆・改訂には OpenAI Codex（GPT-6）を使用しました。"
       },
-      "updated": "2026-09-17",
-      "review_status": "pending"
+      "updated": "2026-12-19",
+      "review_status": "self_reviewed",
+      "review_statement": {
+        "en": "The authors have verified the mathematical arguments.",
+        "zh": "全体作者已核验本文的数学论证。",
+        "ja": "著者全員が本論文の数学的議論を検証しました。"
+      }
     },
     {
       "id": "demailly-pham-equality",
